@@ -1,0 +1,6 @@
+* [run()](#run)
+* [get()](#get)
+* [post()](#post)
+* [sendFiles()](#sendFiles)
+* [abort()](#abort)
+* [info()](#info)

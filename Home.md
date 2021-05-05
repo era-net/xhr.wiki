@@ -1,29 +1,40 @@
 # xhr
 
 ## Getting started
-Download the xhr repository and add it as a script to your html document before your custom javascript file.  
+Download the xhr repository and add it as a script to your html document before your custom javascript file or copy / paste the [Template](#template) below.
 `<script src="./xhr.min.js" type="text/javascript"></script>`    
 
 add your own custom javascript file  
-`<script src="./main.js" type="text/javascript"></script>`
+`<script src="./main.js" type="text/javascript"></script>`  
 
-You are now ready, to make an xhr instance like so:
+You are now ready to create the xhr instance.
 ```
     let x = new xhr();
     x.info();
 ```  
-Now if you can see the xhr output in the console, you are done! Otherwise check if you inherited the repository correctly into your html document.
+Now if you can see the xhr output in the console, you are done! Otherwise check if you inherited the repository correctly into your html document.  
 
-## Documentation
-List of contents:
-* [run()](#run)
-* [get()](#get)
-* [post()](#post)
-* [sendFiles()](#sendFiles)
-* [abort()](#abort)
-* [info()](#info)
+## Template
+```
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        
+        <script src="./xhr.min.js" type="text/javascript"></script>
+        <script src="./main.js" type="text/javascript"></script>
+    </body>
+    </html>
+```
 
 ***
+
+## Documentation
 
 ### `run()`  
 `run(str(method), str(url))`
